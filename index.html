@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nextwavetech - Ready for Non-Stop Entertainment</title>
+    <title>FeatherFlix - Ready for Non-Stop Entertainment</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -29,25 +29,25 @@
         .streaming-card {
             background: rgba(0, 0, 0, 0.8);
             backdrop-filter: blur(10px);
-            border: 1px solid rgba(34, 197, 94, 0.3);
+            border: 1px solid rgba(220, 38, 38, 0.3);
             transition: all 0.3s ease;
         }
         .streaming-card:hover {
-            border: 1px solid rgba(34, 197, 94, 0.6);
+            border: 1px solid rgba(220, 38, 38, 0.6);
             transform: translateY(-5px);
-            box-shadow: 0 10px 30px rgba(34, 197, 94, 0.2);
+            box-shadow: 0 10px 30px rgba(220, 38, 38, 0.2);
         }
-        .green-glow {
-            box-shadow: 0 0 20px rgba(34, 197, 94, 0.3);
+        .red-glow {
+            box-shadow: 0 0 20px rgba(220, 38, 38, 0.3);
         }
-        .green-text {
-            color: #22c55e;
+        .red-text {
+            color: #dc2626;
         }
-        .green-gradient {
-            background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+        .red-gradient {
+            background: linear-gradient(135deg, #dc2626 0%, #b91c1c 100%);
         }
-        .green-border {
-            border: 2px solid #22c55e;
+        .red-border {
+            border: 2px solid #dc2626;
         }
         html {
             scroll-behavior: smooth;
@@ -72,7 +72,7 @@
         /* Watch Anywhere section helper */
         .glass-card {
             background: rgba(0,0,0,0.55);
-            border: 1px solid rgba(34,197,94,0.25);
+            border: 1px solid rgba(220,38,38,0.25);
             backdrop-filter: blur(10px);
             box-shadow: 0 10px 30px rgba(0,0,0,0.35);
         }
@@ -80,7 +80,7 @@
         .solution-card { position: relative; }
         .solution-card .card-overlay {
             position: absolute; inset: 0; pointer-events: none;
-            background: radial-gradient(120% 120% at 50% 0%, rgba(34,197,94,0.08), rgba(34,197,94,0.04) 50%, rgba(34,197,94,0.02));
+            background: radial-gradient(120% 120% at 50% 0%, rgba(220,38,38,0.08), rgba(220,38,38,0.04) 50%, rgba(220,38,38,0.02));
             opacity: 1; transition: opacity 0.3s ease;
         }
         .solution-card:hover .card-overlay { opacity: 1; filter: brightness(1.05); }
@@ -91,13 +91,13 @@
     <nav class="relative z-50 px-6 py-6 bg-black/90 backdrop-blur-sm">
         <div class="max-w-7xl mx-auto flex items-center justify-between">
             <div class="flex items-center space-x-3">
-                <img src="assets/images/logos/photo_5940513526915385472_y.jpg" alt="Nextwavetech Logo" class="w-12 h-12 rounded-lg object-cover">
+                <img src="assets/images/logos/5990297781333511195.jpg" alt="FeatherFlix Logo" class="w-12 h-12 rounded-lg object-cover">
                 <span class="text-3xl font-bold text-white">
-                    Nextwavetech <span class="green-text">VIP</span>
+                    Feather<span class="red-text">Flix</span>
                 </span>
             </div>
             
-            <a href="https://t.me/nextwavetech0" target="_blank" rel="noopener" class="green-gradient hover:shadow-lg hover:shadow-green-500/25 text-white px-3 py-2 text-xs rounded-lg font-semibold transition-all shadow-lg green-glow inline-block whitespace-nowrap shrink-0 ml-2 md:ml-0 md:px-6 md:py-3 md:text-base">Join Telegram</a>
+            <a href="https://t.me/featherflix" target="_blank" rel="noopener" class="red-gradient hover:shadow-lg hover:shadow-red-500/25 text-white px-3 py-2 text-xs rounded-lg font-semibold transition-all shadow-lg red-glow inline-block whitespace-nowrap shrink-0 ml-2 md:ml-0 md:px-6 md:py-3 md:text-base">Join Telegram</a>
         </div>
     </nav>
 
@@ -106,14 +106,14 @@
         <!-- Hero Background with Overlay -->
         <div class="absolute inset-0 z-0">
             <!-- Background Image -->
-            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('assets/images/hero-overlays/download%20(2).png');"></div>
+            <div class="absolute inset-0 bg-cover bg-center bg-no-repeat" style="background-image: url('assets/images/hero-overlays/10-definitive-action-movies-of-the-2020s-so-far.avif');"></div>
             
             <!-- Dark Overlay -->
             <div class="absolute inset-0 bg-black/75"></div>
             
-            <!-- Green Accent Overlays -->
-            <div class="absolute top-0 left-0 w-1/3 h-full bg-gradient-to-r from-green-900/20 to-transparent"></div>
-            <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-green-900/20 to-transparent"></div>
+            <!-- Red Accent Overlays -->
+            <div class="absolute top-0 left-0 w-1/3 h-full bg-gradient-to-r from-red-900/20 to-transparent"></div>
+            <div class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-red-900/20 to-transparent"></div>
             <div class="absolute bottom-0 left-0 w-full h-1/3 bg-gradient-to-t from-black/70 to-transparent"></div>
         </div>
 
@@ -122,7 +122,7 @@
             <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">
                 Unlimited Movies, Series & Live TV
                 <br>
-                <span class="green-text">— Anytime, Anywhere</span>
+                <span class="red-text">— Anytime, Anywhere</span>
             </h1>
             
             <p class="text-xl text-white mb-8 font-light max-w-2xl mx-auto">
@@ -130,7 +130,7 @@
             </p>
             
             <div class="flex justify-center">
-                <a href="https://t.me/nextwavetech0" target="_blank" rel="noopener" class="green-gradient hover:shadow-lg hover:shadow-green-500/25 text-white px-10 py-4 rounded-lg text-lg font-bold transition-all transform hover:scale-105 shadow-2xl flex items-center space-x-3 green-glow">
+                <a href="https://t.me/featherflix" target="_blank" rel="noopener" class="red-gradient hover:shadow-lg hover:shadow-red-500/25 text-white px-10 py-4 rounded-lg text-lg font-bold transition-all transform hover:scale-105 shadow-2xl flex items-center space-x-3 red-glow">
                     <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
                         <path d="M8 5v10l8-5-8-5z"/>
                     </svg>
@@ -139,7 +139,7 @@
             </div>
             
             <div class="mt-12">
-                <p class="text-lg green-text font-semibold mb-3">Top quality for the best price!</p>
+                <p class="text-lg red-text font-semibold mb-3">Top quality for the best price!</p>
                 <p class="text-gray-300 max-w-xl mx-auto text-sm">
                     Do you have questions or want more info? We are always ready to help you quickly and personally ✓
                 </p>
@@ -153,7 +153,7 @@
         <div class="max-w-6xl mx-auto">
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 text-center place-items-center justify-items-center">
                 <div class="flex flex-col items-center h-full">
-                    <div class="w-16 h-16 green-gradient rounded-full flex items-center justify-center mx-auto mb-5 green-glow">
+                    <div class="w-16 h-16 red-gradient rounded-full flex items-center justify-center mx-auto mb-5 red-glow">
                         <svg class="w-7 h-7 text-black" fill="currentColor" viewBox="0 0 20 20">
                             <path d="M8 5v10l8-5-8-5z"/>
                         </svg>
@@ -163,7 +163,7 @@
                 </div>
 
                 <div class="flex flex-col items-center h-full">
-                    <div class="w-16 h-16 green-gradient rounded-full flex items-center justify-center mx-auto mb-5 green-glow">
+                    <div class="w-16 h-16 red-gradient rounded-full flex items-center justify-center mx-auto mb-5 red-glow">
                         <svg class="w-7 h-7 text-black" fill="currentColor" viewBox="0 0 20 20">
                             <path d="M2 6a2 2 0 012-2h6a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V6zM14.553 7.106A1 1 0 0014 8v4a1 1 0 00.553.894l2 1A1 1 0 0018 13V7a1 1 0 00-1.447-.894l-2 1z"/>
                         </svg>
@@ -173,7 +173,7 @@
                 </div>
 
                 <div class="flex flex-col items-center h-full">
-                    <div class="w-16 h-16 green-gradient rounded-full flex items-center justify-center mx-auto mb-5 green-glow">
+                    <div class="w-16 h-16 red-gradient rounded-full flex items-center justify-center mx-auto mb-5 red-glow">
                         <svg class="w-7 h-7 text-black" fill="currentColor" viewBox="0 0 20 20">
                             <path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z"/>
                             <path fill-rule="evenodd" d="M4 5a2 2 0 012-2h8a2 2 0 012 2v6a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm3 1a1 1 0 000 2h.01a1 1 0 100-2H7zm3 0a1 1 0 000 2h3a1 1 0 100-2h-3zm-3 4a1 1 0 100 2h.01a1 1 0 100-2H7zm3 0a1 1 0 100 2h3a1 1 0 100-2h-3z" clip-rule="evenodd"/>
@@ -184,7 +184,7 @@
                 </div>
 
                 <div class="flex flex-col items-center h-full">
-                    <div class="w-16 h-16 green-gradient rounded-full flex items-center justify-center mx-auto mb-5 green-glow">
+                    <div class="w-16 h-16 red-gradient rounded-full flex items-center justify-center mx-auto mb-5 red-glow">
                         <svg class="w-7 h-7 text-black" fill="currentColor" viewBox="0 0 20 20">
                             <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
                         </svg>
@@ -237,8 +237,8 @@
         <div class="absolute inset-0 -z-10 bg-cover bg-center" style="background-image: url('assets/images/overlays/free-iptv-featured-image.webp');"></div>
         <!-- Dark + green tint overlay (aligned with hero style) -->
         <div class="absolute inset-0 -z-10 bg-black/60"></div>
-        <div class="absolute top-0 left-0 -z-10 w-1/3 h-full bg-gradient-to-r from-green-900/20 to-transparent"></div>
-        <div class="absolute top-0 right-0 -z-10 w-1/3 h-full bg-gradient-to-l from-green-900/20 to-transparent"></div>
+        <div class="absolute top-0 left-0 -z-10 w-1/3 h-full bg-gradient-to-r from-red-900/20 to-transparent"></div>
+        <div class="absolute top-0 right-0 -z-10 w-1/3 h-full bg-gradient-to-l from-red-900/20 to-transparent"></div>
         <div class="absolute bottom-0 left-0 -z-10 w-full h-1/3 bg-gradient-to-t from-black/70 to-transparent"></div>
 
         <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-8 items-center justify-center">
@@ -248,26 +248,26 @@
                 <p class="text-gray-300 mt-4 text-lg">Compatible with Smart TVs, Android, iOS, Firestick, and more. Your entertainment follows you everywhere.</p>
 
                 <div class="mt-8 grid sm:grid-cols-2 gap-4 place-items-center justify-items-center">
-                    <div class="flex items-center gap-3 px-5 py-3 rounded-xl bg-black/60 border border-green-500/30 hover:border-green-500/60 transition">
-                        <svg class="w-5 h-5 text-green-400" viewBox="0 0 20 20" fill="currentColor"><path d="M2 5a2 2 0 012-2h12a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V5z"/><path d="M6 17h8a1 1 0 100-2H6a1 1 0 100 2z"/></svg>
+                    <div class="flex items-center gap-3 px-5 py-3 rounded-xl bg-black/60 border border-red-500/30 hover:border-red-500/60 transition">
+                        <svg class="w-5 h-5 text-red-400" viewBox="0 0 20 20" fill="currentColor"><path d="M2 5a2 2 0 012-2h12a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V5z"/><path d="M6 17h8a1 1 0 100-2H6a1 1 0 100 2z"/></svg>
                         <span class="text-white font-medium">Smart TV</span>
                     </div>
-                    <div class="flex items-center gap-3 px-5 py-3 rounded-xl bg-black/60 border border-green-500/30 hover:border-green-500/60 transition">
-                        <svg class="w-5 h-5 text-green-400" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4h10a2 2 0 012 2v8a2 2 0 01-2 2H7a2 2 0 01-2-2V6a2 2 0 012-2zm5 10a1 1 0 100-2 1 1 0 000 2z"/><rect x="9" y="18" width="6" height="2" rx="1"/></svg>
+                    <div class="flex items-center gap-3 px-5 py-3 rounded-xl bg-black/60 border border-red-500/30 hover:border-red-500/60 transition">
+                        <svg class="w-5 h-5 text-red-400" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4h10a2 2 0 012 2v8a2 2 0 01-2 2H7a2 2 0 01-2-2V6a2 2 0 012-2zm5 10a1 1 0 100-2 1 1 0 000 2z"/><rect x="9" y="18" width="6" height="2" rx="1"/></svg>
                         <span class="text-white font-medium">Mobile & Tablet</span>
                     </div>
-                    <div class="flex items-center gap-3 px-5 py-3 rounded-xl bg-black/60 border border-green-500/30 hover:border-green-500/60 transition">
-                        <svg class="w-5 h-5 text-green-400" viewBox="0 0 20 20" fill="currentColor"><path d="M4 3a2 2 0 00-2 2v7a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4z"/><path d="M8 15h4a1 1 0 010 2H8a1 1 0 010-2z"/></svg>
+                    <div class="flex items-center gap-3 px-5 py-3 rounded-xl bg-black/60 border border-red-500/30 hover:border-red-500/60 transition">
+                        <svg class="w-5 h-5 text-red-400" viewBox="0 0 20 20" fill="currentColor"><path d="M4 3a2 2 0 00-2 2v7a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4z"/><path d="M8 15h4a1 1 0 010 2H8a1 1 0 010-2z"/></svg>
                         <span class="text-white font-medium">Desktop</span>
                     </div>
-                    <div class="flex items-center gap-3 px-5 py-3 rounded-xl bg-black/60 border border-green-500/30 hover:border-green-500/60 transition">
-                        <svg class="w-5 h-5 text-green-400" viewBox="0 0 24 24" fill="currentColor"><path d="M7 7h10v6H7z"/><path d="M5 17h14a1 1 0 110 2H5a1 1 0 110-2z"/></svg>
+                    <div class="flex items-center gap-3 px-5 py-3 rounded-xl bg-black/60 border border-red-500/30 hover:border-red-500/60 transition">
+                        <svg class="w-5 h-5 text-red-400" viewBox="0 0 24 24" fill="currentColor"><path d="M7 7h10v6H7z"/><path d="M5 17h14a1 1 0 110 2H5a1 1 0 110-2z"/></svg>
                         <span class="text-white font-medium">Firestick</span>
                     </div>
                 </div>
 
                 <div class="mt-8 flex justify-center">
-                    <a href="https://t.me/nextwavetech0" target="_blank" rel="noopener" class="green-gradient hover:shadow-lg hover:shadow-green-500/25 text-white font-semibold px-6 py-3 rounded-xl green-glow inline-block">Get Started Today</a>
+                    <a href="https://t.me/featherflix" target="_blank" rel="noopener" class="red-gradient hover:shadow-lg hover:shadow-red-500/25 text-white font-semibold px-6 py-3 rounded-xl red-glow inline-block">Get Started Today</a>
                 </div>
             </div>
 
@@ -285,19 +285,19 @@
         <div class="max-w-6xl mx-auto">
             <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center place-items-center justify-items-center">
                 <div>
-                    <div class="text-4xl md:text-5xl font-extrabold green-text mb-2">10M+</div>
+                    <div class="text-4xl md:text-5xl font-extrabold red-text mb-2">10M+</div>
                     <div class="text-gray-400 text-sm md:text-base">Active Users</div>
                 </div>
                 <div>
-                    <div class="text-4xl md:text-5xl font-extrabold green-text mb-2">50K+</div>
+                    <div class="text-4xl md:text-5xl font-extrabold red-text mb-2">50K+</div>
                     <div class="text-gray-400 text-sm md:text-base">Movies & Shows</div>
                 </div>
                 <div>
-                    <div class="text-4xl md:text-5xl font-extrabold green-text mb-2">99.9%</div>
+                    <div class="text-4xl md:text-5xl font-extrabold red-text mb-2">99.9%</div>
                     <div class="text-gray-400 text-sm md:text-base">Uptime</div>
                 </div>
                 <div>
-                    <div class="text-4xl md:text-5xl font-extrabold green-text mb-2">4.9</div>
+                    <div class="text-4xl md:text-5xl font-extrabold red-text mb-2">4.9</div>
                     <div class="text-gray-400 flex items-center justify-center text-sm md:text-base">
                         <svg class="w-5 h-5 text-yellow-400 mr-1" fill="currentColor" viewBox="0 0 20 20">
                             <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
@@ -322,49 +322,49 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 place-items-center justify-items-center">
                 <div class="solution-card streaming-card rounded-2xl p-8 text-center w-full min-h-[380px] flex flex-col">
                     <div class="card-overlay rounded-2xl"></div>
-                    <div class="w-16 h-16 green-gradient rounded-full flex items-center justify-center mx-auto mb-6 green-glow">
+                    <div class="w-16 h-16 red-gradient rounded-full flex items-center justify-center mx-auto mb-6 red-glow">
                         <svg class="w-7 h-7 text-black" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7-11-7z"/></svg>
                     </div>
                     <h3 class="text-xl font-semibold text-white">Premium Subscription</h3>
                     <p class="text-gray-400 mt-3">Full access to our entertainment library with unlimited streaming subscriptions</p>
                     <div class="mt-auto flex justify-center">
-                        <a href="https://t.me/nextwavetech0" target="_blank" rel="noopener" class="green-border text-white px-5 py-2 rounded-lg hover:bg-green-500/10 transition inline-block">Learn More</a>
+                        <a href="https://t.me/featherflix" target="_blank" rel="noopener" class="red-border text-white px-5 py-2 rounded-lg hover:bg-red-500/10 transition inline-block">Learn More</a>
                     </div>
                 </div>
 
                 <div class="solution-card streaming-card rounded-2xl p-8 text-center w-full min-h-[380px] flex flex-col">
                     <div class="card-overlay rounded-2xl"></div>
-                    <div class="w-16 h-16 green-gradient rounded-full flex items-center justify-center mx-auto mb-6 green-glow">
+                    <div class="w-16 h-16 red-gradient rounded-full flex items-center justify-center mx-auto mb-6 red-glow">
                         <svg class="w-7 h-7 text-black" viewBox="0 0 24 24" fill="currentColor"><path d="M4 5h16v10H4z"/><path d="M8 18h8a1 1 0 110 2H8a1 1 0 110-2z"/></svg>
                     </div>
                     <h3 class="text-xl font-semibold text-white">Panel Provision</h3>
                     <p class="text-gray-400 mt-3">Complete streaming panel solutions for businesses and resellers</p>
                     <div class="mt-auto flex justify-center">
-                        <a href="https://t.me/nextwavetech0" target="_blank" rel="noopener" class="green-border text-white px-5 py-2 rounded-lg hover:bg-green-500/10 transition inline-block">Explore</a>
+                        <a href="https://t.me/featherflix" target="_blank" rel="noopener" class="red-border text-white px-5 py-2 rounded-lg hover:bg-red-500/10 transition inline-block">Explore</a>
                     </div>
                 </div>
 
                 <div class="solution-card streaming-card rounded-2xl p-8 text-center w-full min-h-[380px] flex flex-col">
                     <div class="card-overlay rounded-2xl"></div>
-                    <div class="w-16 h-16 green-gradient rounded-full flex items-center justify-center mx-auto mb-6 green-glow">
+                    <div class="w-16 h-16 red-gradient rounded-full flex items-center justify-center mx-auto mb-6 red-glow">
                         <svg class="w-7 h-7 text-black" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a2 2 0 012 2v6h6a2 2 0 012 2v0a2 2 0 01-2 2h-6v6a2 2 0 01-2 2v0a2 2 0 01-2-2v-6H4a2 2 0 01-2-2v0a2 2 0 012-2h6V4a2 2 0 012-2z"/></svg>
                     </div>
                     <h3 class="text-xl font-semibold text-white">Credit System</h3>
                     <p class="text-gray-400 mt-3">Flexible payment options with our digital credit system</p>
                     <div class="mt-auto flex justify-center">
-                        <a href="https://t.me/nextwavetech0" target="_blank" rel="noopener" class="green-border text-white px-5 py-2 rounded-lg hover:bg-green-500/10 transition inline-block">Get Credits</a>
+                        <a href="https://t.me/featherflix" target="_blank" rel="noopener" class="red-border text-white px-5 py-2 rounded-lg hover:bg-red-500/10 transition inline-block">Get Credits</a>
                     </div>
                 </div>
 
                 <div class="solution-card streaming-card rounded-2xl p-8 text-center w-full min-h-[380px] flex flex-col">
                     <div class="card-overlay rounded-2xl"></div>
-                    <div class="w-16 h-16 green-gradient rounded-full flex items-center justify-center mx-auto mb-6 green-glow">
+                    <div class="w-16 h-16 red-gradient rounded-full flex items-center justify-center mx-auto mb-6 red-glow">
                         <svg class="w-7 h-7 text-black" viewBox="0 0 24 24" fill="currentColor"><path d="M7 7h10v6H7z"/><path d="M5 17h14a1 1 0 110 2H5a1 1 0 110-2z"/></svg>
                     </div>
                     <h3 class="text-xl font-semibold text-white">Rebrand Services</h3>
                     <p class="text-gray-400 mt-3">Personalized streaming experience with your own custom branding</p>
                     <div class="mt-auto flex justify-center">
-                        <a href="https://t.me/nextwavetech0" target="_blank" rel="noopener" class="green-border text-white px-5 py-2 rounded-lg hover:bg-green-500/10 transition inline-block">Customize</a>
+                        <a href="https://t.me/featherflix" target="_blank" rel="noopener" class="red-border text-white px-5 py-2 rounded-lg hover:bg-red-500/10 transition inline-block">Customize</a>
             </div>
                 </div>
             </div>
@@ -424,10 +424,10 @@
                 Ready to Start Streaming?
             </h2>
             <p class="text-xl text-gray-300 mb-6">
-                Join thousands of users who trust Nextwavetech for their entertainment needs.
+                Join thousands of users who trust FeatherFlix for their entertainment needs.
             </p>
             <div class="flex justify-center">
-                <a href="https://t.me/nextwavetech0" target="_blank" rel="noopener" class="green-gradient text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-lg hover:shadow-green-500/25 transition-all transform hover:scale-105 green-glow inline-block">
+                <a href="https://t.me/featherflix" target="_blank" rel="noopener" class="red-gradient text-white px-8 py-4 rounded-full text-lg font-semibold hover:shadow-lg hover:shadow-red-500/25 transition-all transform hover:scale-105 red-glow inline-block">
                     Get Started Now
                 </a>
             </div>
@@ -435,10 +435,10 @@
     </section>
 
     <!-- Footer -->
-    <footer class="px-6 py-14 border-t border-green-900/20 bg-black">
+    <footer class="px-6 py-14 border-t border-red-900/20 bg-black">
         <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
             <div>
-                <h3 class="text-2xl font-extrabold text-white">Nextwavetech <span class="green-text">VIP</span></h3>
+                <h3 class="text-2xl font-extrabold text-white">Feather<span class="red-text">Flix</span></h3>
                 <p class="text-gray-400 mt-3 max-w-md">Your premium destination for unlimited entertainment. Stream movies, series, and live TV anywhere.</p>
             </div>
             <div>
@@ -452,11 +452,11 @@
             </div>
             <div>
                 <h4 class="text-white font-semibold mb-3">Connect</h4>
-                <a href="https://t.me/nextwavetech0" target="_blank" rel="noopener" class="green-gradient text-white px-6 py-3 rounded-lg font-semibold green-glow inline-block">Join Our Telegram</a>
+                <a href="https://t.me/featherflix" target="_blank" rel="noopener" class="red-gradient text-white px-6 py-3 rounded-lg font-semibold red-glow inline-block">Join Our Telegram</a>
             </div>
         </div>
         <div class="max-w-7xl mx-auto mt-10 pt-6 border-t border-gray-800 text-gray-500 text-sm text-center">
-            © 2024 Nextwavetech VIP. All rights reserved.
+            © 2024 FeatherFlix. All rights reserved.
         </div>
     </footer>
 

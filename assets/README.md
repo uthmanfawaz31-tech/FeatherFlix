@@ -1,15 +1,15 @@
 # Assets Folder Structure
 
-This folder contains all the visual assets for the Nextwavetech streaming landing page.
+This folder contains all the visual assets for the FeatherFlix streaming landing page.
 
 ## Folder Structure:
 ```
 assets/
 ├── images/
 │   ├── logos/           # Company logos and branding
-│   │   ├── nextwavetech-logo.png
-│   │   ├── nextwavetech-logo-white.png
-│   │   └── nextwavetech-icon.svg
+│   │   ├── featherflix-logo.png
+│   │   ├── featherflix-logo-white.png
+│   │   └── featherflix-icon.svg
 │   └── hero-overlays/   # Hero section background overlays
 │       ├── movie-poster-1.jpg
 │       ├── movie-poster-2.jpg
